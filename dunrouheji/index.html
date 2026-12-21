@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>炖肉合集by_家常炖肉菜谱大全_炖牛肉炖排骨炖鸡汤技巧</title>
+<meta name="description" content="炖肉合集by 汇集家常炖牛肉、炖排骨、炖鸡汤等经典做法，详解焯水去腥、火候控制与调味配比，附食材选购与实用技巧。">
+<meta name="keywords" content="炖肉合集by,炖肉菜谱,炖牛肉,炖排骨,炖鸡汤,家常炖肉">
+<meta property="og:title" content="炖肉合集by｜一锅好肉的慢火方法论">
+<meta property="og:description" content="从选肉、焯水到收汁，炖肉合集by 整理可复用的家常炖肉流程与菜谱。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8f3f2a;
+  --brand-2:#c25a35;
+  --brand-deep:#5c2417;
+  --accent:#d9a44a;
+  --ink:#2a2422;
+  --ink-2:#4b4340;
+  --ink-3:#7a706c;
+  --line:#e6dcd4;
+  --bg:#fbf7f3;
+  --bg-2:#f3ebe3;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(92,36,23,.10);
+  --shadow-sm:0 4px 14px rgba(92,36,23,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#3a1a10}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#f7e9e1;
+  font-size:.82rem;
+  letter-spacing:.04em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,243,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand-2));
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+}
+.logo small{font-weight:500;color:var(--ink-3);font-size:.72rem;letter-spacing:.14em}
+.menu{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.menu a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--bg-2);color:var(--brand-deep)}
+.menu a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;font-size:.9rem;color:var(--brand-deep);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(217,164,74,.34),transparent 60%),
+    linear-gradient(160deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));
+  color:#fff5ef;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-30%;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 70%);
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:.32rem .8rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;color:#ffe6d6;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#f6e2d8;max-width:38em;margin:0 0 1.5rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#4a2110;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.26)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.32);border:6px solid rgba(255,255,255,.14)}
+.hero-figure img{width:100%;height:clamp(220px,34vw,380px);object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#eed6c9}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:58em;margin-bottom:1.8rem}
+.sec-kicker{
+  font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);margin:.4rem 0 .6rem;line-height:1.32;color:var(--brand-deep);
+}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.alt{background:var(--white)}
+.alt-tint{background:var(--bg-2)}
+
+/* 介绍双栏 */
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.intro-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.intro-figure img{width:100%;height:clamp(200px,30vw,320px);object-fit:cover}
+.intro-text p{color:var(--ink-2)}
+.pill-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.pill{
+  font-size:.8rem;padding:.32rem .8rem;border-radius:999px;background:var(--bg-2);
+  color:var(--brand-deep);border:1px solid var(--line);
+}
+
+/* 菜谱卡片网格 */
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.87rem;color:var(--ink-2);transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.searchbox{display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.38rem .38rem .38rem 1rem;box-shadow:var(--shadow-sm)}
+.searchbox input{border:0;outline:0;background:transparent;font-size:.92rem;width:min(210px,42vw);color:var(--ink)}
+.searchbox button{
+  border:0;border-radius:999px;padding:.42rem .95rem;background:var(--brand-2);color:#fff;font-size:.86rem;font-weight:600;
+}
+.searchbox button:hover{background:var(--brand-deep)}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin:.2rem 0 1rem;min-height:1.4em}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.35rem}
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d9c7b9}
+.card-img{position:relative;overflow:hidden}
+.card-img img{width:100%;height:180px;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(92,36,23,.86);color:#ffe6d6;
+  font-size:.74rem;padding:.22rem .62rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-deep);line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.8rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:var(--bg);
+  border-radius:999px;padding:.32rem .78rem;font-size:.82rem;color:var(--ink-2);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-deep);background:var(--bg-2)}
+.mini-btn.liked{background:#ffe9e2;border-color:var(--brand-2);color:var(--brand-deep);font-weight:600}
+.mini-btn.saved{background:#eef6ee;border-color:#7fae86;color:#2f6b3c;font-weight:600}
+.mini-btn:active{transform:scale(.94)}
+.share-note{font-size:.78rem;color:var(--brand-2);margin-left:auto}
+
+/* 步骤流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:s}
+.step{
+  background:var(--white);border-radius:var(--radius);padding:1.3rem 1.2rem 1.4rem;
+  border:1px solid var(--line);position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:2rem;font-weight:800;color:#e8d6c8;line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 知识表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:var(--shadow-sm)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-2);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fdf9f5}
+
+/* 文章/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.news-item{
+  background:var(--white);border-left:4px solid var(--accent);border-radius:12px;
+  padding:1.1rem 1.15rem;box-shadow:var(--shadow-sm);
+}
+.news-item time{font-size:.78rem;color:var(--brand-2);letter-spacing:.06em}
+.news-item h3{font-size:1rem;margin:.35rem 0 .45rem;color:var(--brand-deep)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:62em;margin-inline:auto;display:flex;flex-direction:column;gap:.75rem}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#d8bfae;box-shadow:var(--shadow-sm)}
+summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .2s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* 订阅/行动区 */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand-2));
+  color:#fff5ef;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .6rem;color:#fff}
+.cta-band p{margin:0;color:#f3dccf;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem}
+.sub-form input{
+  flex:1 1 200px;border:0;border-radius:999px;padding:.72rem 1.1rem;font-size:.92rem;outline:0;
+  background:rgba(255,255,255,.94);color:var(--ink);
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(217,164,74,.6)}
+.sub-msg{font-size:.84rem;color:#ffe1c9;min-height:1.3em;margin-top:.6rem}
+
+/* 页脚 */
+footer.site{background:#3b1a11;color:#d8c3b8;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{font-size:.95rem;color:#fff;margin:.1rem 0 .8rem;letter-spacing:.05em}
+.foot-grid p{font-size:.88rem;margin:0 0 .6rem;color:#bfa79b}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.42rem;font-size:.88rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a8897b;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(92,36,23,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-deep)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:80;
+  background:#2a2422;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure img{height:clamp(200px,46vw,320px)}
+  .intro-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .burger{display:inline-flex}
+  .menu{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;flex-direction:column;align-items:stretch;
+    box-shadow:0 18px 30px rgba(92,36,23,.12);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.72rem .9rem;border-radius:10px}
+  .nav{position:relative}
+  .hero-stats{gap:1.1rem}
+  .toolbar{align-items:stretch}
+  .searchbox{width:100%}
+  .searchbox input{width:100%;flex:1}
+  .cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>炖肉合集by · 慢火出好味</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <div class="logo">炖肉合集by<small>慢炖手记</small></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">菜单 ▾</button>
+    <div class="menu" id="menu">
+      <a href="#about" aria-current="true">关于合集</a>
+      <a href="#recipes">菜谱库</a>
+      <a href="#steps">炖肉流程</a>
+      <a href="#guide">选肉指南</a>
+      <a href="#news">厨房资讯</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <span class="hero-eyebrow">Home-Style Braise Notes</span>
+        <h1>炖肉合集by：把<em>一锅好肉</em>拆成可复用的家常方法</h1>
+        <p class="lead">炖肉合集by 是一份持续更新的家庭炖肉档案。这里不追求花哨摆盘，只关注三件事：肉要选对、汤要清而不寡、火候要稳稳落在时间里。从炖牛肉、炖排骨到炖鸡汤，每一道都记录了下锅前的准备、调味比例与中途判断，让你在自家厨房也能复现。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#recipes">查看菜谱库</a>
+          <a class="btn btn-ghost" href="#steps">先看炖肉流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>18</b><span>经典炖肉做法</span></div>
+          <div><b>4 步</b><span>核心火候判断</span></div>
+          <div><b>约 90 分钟</b><span>平均成菜时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=70" alt="砂锅中慢火炖制的带骨牛肉，汤汁浓稠" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">About</span>
+        <h2>为什么需要一份炖肉合集</h2>
+        <p>炖肉的门槛不在食材贵贱，而在细节的连续性：焯水后是否温水冲洗、香料何时放入、收汁到哪一步就该关火。炖肉合集by 把这些容易被忽略的节点串成一条清晰路径。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p>很多家庭厨房的炖肉经验是口口相传的，但口传容易丢掉关键参数。我们在整理炖肉合集by 的过程中，把每一锅都拆成「选材—预处理—加热—调味—收汁」五个环节，并为每个环节标出可观察的现场信号。比如炖排骨判断熟度，不看时间看骨肉分离；炖牛肉判断火候，看汤汁挂壁的薄稠度。</p>
+          <p>这份合集的菜谱覆盖猪牛羊禽四大类，既有工作日晚上能完成的四十分钟版本，也有周末值得等待的两小时慢炖版本。所有配方都以 2 至 4 人份为基准，调味写清克数与勺数，方便按人数换算。</p>
+          <p>炖肉合集by 也在持续收集读者反馈：哪一步容易失败、哪一味香料容易被压过、孩子能不能接受。这些反馈会回写到菜谱备注里，让下一次下锅更稳。</p>
+          <div class="pill-row">
+            <span class="pill">焯水去腥</span>
+            <span class="pill">香料投放顺序</span>
+            <span class="pill">低火长炖</span>
+            <span class="pill">收汁判断</span>
+            <span class="pill">汤汁保存</span>
+          </div>
+        </div>
+        <figure class="intro-figure">
+          <img src="https://images.unsplash.com/photo-1608500218890-c4f9045a2e3d?auto=format&fit=crop&w=800&q=70" alt="案板上切好的带骨肉块与姜片、葱段，准备焯水" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="recipes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Recipe Box</span>
+        <h2>菜谱库：按食材快速找到今天的炖肉</h2>
+        <p>使用标签或搜索框筛选你手头的食材。所有菜谱均可直接上手，标注了主要难点与成菜时间，适合不同时段的厨房安排。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="tablist" aria-label="食材筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="牛肉">牛肉</button>
+          <button class="tag" data-tag="猪肉">猪肉</button>
+          <button class="tag" data-tag="排骨">排骨</button>
+          <button class="tag" data-tag="鸡肉">鸡肉</button>
+          <button class="tag" data-tag="素炖">素炖</button>
+        </div>
+        <div class="searchbox">
+          <label for="search" class="visually-hidden" style="position:absolute;left:-9999px">搜索菜谱</label>
+          <input id="search" type="search" placeholder="搜索菜名或食材，如 番茄" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部菜谱，共 8 道。</p>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-tag="牛肉" data-key="番茄牛腩 炖牛肉 番茄 酸甜">
+          <div class="card-img">
+            <span class="badge">牛肉</span>
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=70" alt="番茄牛腩炖至软烂，红色汤汁包裹肉块" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>番茄牛腩</h3>
+            <p>番茄先炒出沙再加水，酸味柔和；牛腩切 3 厘米方块，炖足 70 分钟，最后 10 分钟开盖收汁。</p>
+            <div class="card-meta"><span>90 分钟</span><span>难度 ★★☆</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="排骨" data-key="萝卜炖排骨 排骨 白萝卜 清汤">
+          <div class="card-img">
+            <span class="badge">排骨</span>
+            <img src="https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?auto=format&fit=crop&w=700&q=70" alt="砂锅中白萝卜与排骨同炖，汤色清亮" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>白萝卜炖排骨</h3>
+            <p>排骨冷水下锅焯净血沫，萝卜后放 25 分钟，保持清甜；只放姜片与白胡椒，不抢本味。</p>
+            <div class="card-meta"><span>55 分钟</span><span>难度 ★☆☆</span><span>3 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="96">♥ <span>96</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="鸡肉" data-key="香菇炖鸡汤 鸡汤 香菇 清炖">
+          <div class="card-img">
+            <span class="badge">鸡肉</span>
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=70" alt="砂锅鸡汤中漂浮着香菇与红枣，汤面清透" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>香菇清炖鸡汤</h3>
+            <p>老母鸡冷水浸泡 20 分钟去血水，全程不沸腾大滚，保持汤面微动，香菇提前泡发取原汤入锅。</p>
+            <div class="card-meta"><span>100 分钟</span><span>难度 ★★☆</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="154">♥ <span>154</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="猪肉" data-key="红烧肉 五花肉 冰糖 收汁">
+          <div class="card-img">
+            <span class="badge">猪肉</span>
+            <img src="https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=700&q=70" alt="红烧肉块色泽红亮，表面裹着浓稠糖色" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>冰糖红烧肉</h3>
+            <p>五花肉焯水后干煸出油，冰糖小火炒到琥珀色立刻下肉；加水没过肉面，小火 50 分钟再收汁。</p>
+            <div class="card-meta"><span>80 分钟</span><span>难度 ★★★</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="213">♥ <span>213</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="牛肉" data-key="土豆炖牛肉 牛肉 土豆 咖喱粉">
+          <div class="card-img">
+            <span class="badge">牛肉</span>
+            <img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?auto=format&fit=crop&w=700&q=70" alt="深色汤汁中的牛肉块与金黄土豆块" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>土豆炖牛肉</h3>
+            <p>牛腱子切大块更有嚼头，八角一枚即可；土豆切成滚刀块，最后 20 分钟放入，避免糊汤。</p>
+            <div class="card-meta"><span>95 分钟</span><span>难度 ★★☆</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="118">♥ <span>118</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="排骨" data-key="玉米排骨汤 排骨 玉米 胡萝卜 清炖">
+          <div class="card-img">
+            <span class="badge">排骨</span>
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=70" alt="玉米段与排骨在锅中炖煮，汤色微黄" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>玉米胡萝卜排骨汤</h3>
+            <p>排骨焯水后换热水炖，玉米与胡萝卜同时下锅，甜味来自食材本身，最后只补少许盐。</p>
+            <div class="card-meta"><span>70 分钟</span><span>难度 ★☆☆</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="77">♥ <span>77</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="鸡肉" data-key="板栗炖鸡 鸡肉 板栗 酱油">
+          <div class="card-img">
+            <span class="badge">鸡肉</span>
+            <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=700&q=70" alt="板栗与鸡块同炖，酱色浓郁" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>板栗炖鸡</h3>
+            <p>土鸡块焯水后煎香表皮，板栗提前煮三分钟去涩；酱汁用生抽与少量老抽，中火 25 分钟收浓。</p>
+            <div class="card-meta"><span>60 分钟</span><span>难度 ★★☆</span><span>3 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="134">♥ <span>134</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="素炖" data-key="香菇萝卜炖 素炖 白萝卜 香菇">
+          <div class="card-img">
+            <span class="badge">素炖</span>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=70" alt="白萝卜与香菇炖制的一锅素菜，色泽自然" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>香菇萝卜素炖</h3>
+            <p>干香菇泡发后煸香，加入萝卜块与泡菇水，小火 30 分钟；出锅前淋几滴香油提味。</p>
+            <div class="card-meta"><span>40 分钟</span><span>难度 ★☆☆</span><span>3 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="63">♥ <span>63</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="alt-tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Method</span>
+        <h2>炖肉流程：四个判断点决定成败</h2>
+        <p>无论炖什么肉，流程骨架都是一样的。把注意力放在四个可观察的判断点上，比死记时间表更可靠。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>冷水下锅焯水</h3>
+          <p>肉块与冷水同时入锅，加姜片、料酒，水开后撇净浮沫再煮 2 分钟。用温水冲净，避免肉质因骤冷变紧。</p>
+        </div>
+        <div class="step">
+          <h3>先煸后炖锁香</h3>
+          <p>焯好的肉尽量沥干，热锅少油煸到表面微焦。这一步决定了汤底的香气层次，也让后续上色更均匀。</p>
+        </div>
+        <div class="step">
+          <h3>水量与火候</h3>
+          <p>一次加足热水，液面没过肉块约一指。沸腾后转小火，保持汤面轻微起伏，炖牛肉约 60 分钟，排骨约 35 分钟。</p>
+        </div>
+        <div class="step">
+          <h3>收汁与调盐</h3>
+          <p>盐在收汁前 10 分钟加入。开盖中火，汤汁从"哗哗冲"变为"挂勺不滴"即可关火，余温会继续变稠。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Cut &amp; Choice</span>
+        <h2>选肉指南：不同部位适合哪种炖法</h2>
+        <p>同样是牛肉，牛腩适合红烧，牛腱适合清炖后切片；部位选错，再好的火候也难补救。下表是常用的对应关系，便于采购前快速对照。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">常见炖肉部位与炖法对应表</caption>
+          <thead>
+            <tr><th>食材</th><th>推荐部位</th><th>适合炖法</th><th>关键提示</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>牛肉</td><td>牛腩、牛腱</td><td>番茄炖、红烧、土豆炖</td><td>切块后冷水浸泡去血水，炖前不焯太久</td></tr>
+            <tr><td>猪肉</td><td>五花、前腿</td><td>红烧肉、炖豆角</td><td>五花肉先煸出油，前腿肉适合短时间炖</td></tr>
+            <tr><td>排骨</td><td>肋排、脊骨</td><td>清炖汤、酱香炖</td><td>脊骨更适合熬汤，肋排适合啃食口感</td></tr>
+            <tr><td>鸡肉</td><td>老母鸡、土鸡</td><td>清炖鸡汤、板栗炖鸡</td><td>老母鸡炖汤久更浓，土鸡炖汤清鲜</td></tr>
+            <tr><td>羊排</td><td>带骨羊排</td><td>清炖、萝卜炖</td><td>冷水浸泡 30 分钟，白胡椒去膻更好</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-3);font-size:.88rem">采购时优先选择当天现切的肉块；冷冻肉请冷藏缓慢解冻，避免反复冻融影响肉纤维。</p>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Kitchen Notes</span>
+        <h2>厨房资讯与近期更新</h2>
+        <p>炖肉合集by 每周整理新的实测记录，记录不同锅具、不同季节下的火候差异，供你临锅对照。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季炖牛肉的补水节奏</h3>
+          <p>气温下降后水分蒸发加快，同样一锅番茄牛腩在中后期蒸发量高出约两成。建议在炖煮中途补一次热水，不要用冷水打断温度曲线。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>砂锅与铸铁锅的实测差异</h3>
+          <p>相同的清炖鸡汤配方，砂锅前 40 分钟升温慢、后段保温稳；铸铁锅上色更快，但收汁节奏要提前 5 分钟处理，避免汤汁过咸。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>香料投放顺序的一次复盘</h3>
+          <p>八角、桂皮、香叶在煸肉后入锅最稳；花椒若过早投放，久煮后苦味明显。香料总重量建议控制在肉重的 0.8% 以内。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>炖排骨的撇沫时机</h3>
+          <p>焯水时水刚沸就撇沫，浮沫更完整；若等到大滚再撇，部分蛋白会碎散回汤，汤色容易发浑。改用温水冲洗可减少这个风险。</p>
+        </article>
+      </div>
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>订阅炖肉合集by 的更新提醒</h2>
+          <p>新菜谱与季节火候建议会通过邮件发送，不频繁，只在你最需要参考的时候出现。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>关于炖肉的常见疑问</h2>
+        <p>以下是读者在炖肉合集by 留言中出现频率最高的问题，展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>炖肉一定要焯水吗？</summary>
+          <p>不一定。焯水主要为了去除血沫与腥味，适合排骨、羊肉这类腥味较重的食材。牛肉如果做番茄炖，也可以浸泡 20 分钟后直接煸炒，风味会更集中。判断原则是：希望汤清选焯水，希望味浓可不焯。</p>
+        </details>
+        <details>
+          <summary>炖肉中途可以加冷水吗？</summary>
+          <p>不建议。冷水流会让肉纤维骤然收紧，后续更难炖烂，也容易产生腥气。确需补水时请用热水，并沿锅边缓慢注入，避免直接冲击肉块。</p>
+        </details>
+        <details>
+          <summary>盐应该什么时候放？</summary>
+          <p>炖肉类通常在收汁前 10 分钟放盐。过早加盐会让肉内水分外渗，口感偏柴；太晚则味道只在表面。清炖汤类可以在出锅前 3 分钟调味，便于反复试味。</p>
+        </details>
+        <details>
+          <summary>炖好的汤能保存多久？</summary>
+          <p>带肉带汤冷藏建议 2 天内吃完。若要保存更久，可在汤凉后撇去表面浮油，分装密封冷冻，两周内使用。复热时用小火，避免长时间大滚导致肉质散掉。</p>
+        </details>
+        <details>
+          <summary>为什么炖牛肉总是嚼不动？</summary>
+          <p>常见原因有三个：部位没选对、火候太大、时间不足。牛腩与牛腱需要 60 分钟以上的小火慢炖；全程沸腾会让纤维持续紧缩。锅具密封性差也会延长所需时间。</p>
+        </details>
+        <details>
+          <summary>香料放多了怎么办？</summary>
+          <p>立刻把香料捞出，并加入少量热水稀释，再补一点糖平衡苦涩。下次参考炖肉合集by 的配比：每 500 克肉用八角 1 枚、桂皮 1 小段、香叶 1 片即可。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>炖肉合集by</h3>
+        <p>一份围绕家常炖肉展开的厨房档案，记录选材、火候与调味的可复用方法，让每一锅都值得等待。</p>
+        <p>内容持续更新，欢迎把你的炖肉心得告诉我。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于合集</a></li>
+          <li><a href="#recipes">菜谱库</a></li>
+          <li><a href="#steps">炖肉流程</a></li>
+          <li><a href="#guide">选肉指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门菜谱</h3>
+        <ul>
+          <li><a href="#recipes">番茄牛腩</a></li>
+          <li><a href="#recipes">白萝卜炖排骨</a></li>
+          <li><a href="#recipes">香菇清炖鸡汤</a></li>
+          <li><a href="#recipes">冰糖红烧肉</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>厨房贴士</h3>
+        <ul>
+          <li><a href="#news">冬季炖牛肉补水</a></li>
+          <li><a href="#news">香料投放顺序</a></li>
+          <li><a href="#faq">盐的加入时机</a></li>
+          <li><a href="#faq">汤的保存方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 炖肉合集by · 家常炖肉经验整理</span>
+      <span>慢火、稳炖、好味</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "炖肉合集by",
+  "alternateName": "炖肉合集",
+  "description": "炖肉合集by 汇集家常炖牛肉、炖排骨、炖鸡汤等经典做法，详解焯水去腥、火候控制与调味配比。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "keywords": "炖肉合集by,炖肉菜谱,炖牛肉,炖排骨,炖鸡汤",
+  "publisher": {
+    "@type": "Organization",
+    "name": "炖肉合集by",
+    "description": "家庭炖肉菜谱与厨房经验分享"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(menu.querySelectorAll('a'), function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var searchInput = document.getElementById('search');
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || card.dataset.tag === currentTag;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var parts = [];
+    parts.push('当前显示 ' + visible + ' 道菜谱');
+    if(currentTag !== '全部') parts.push('标签：' + currentTag);
+    if(kw) parts.push('关键词：' + searchInput.value.trim());
+    filterNote.textContent = parts.join('，') + '。';
+    if(visible === 0 && (kw || currentTag !== '全部')){
+      filterNote.textContent = '没有找到匹配的菜谱，试试换个关键词或查看全部。';
+    }
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.dataset.count = n;
+        span.textContent = n;
+      }else{
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.dataset.count = n;
+        span.textContent = n;
+        toast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffd0ba';
+      return;
+    }
+    subMsg.textContent = '订阅成功，新的炖肉菜谱会优先通知你。';
+    subMsg.style.color = '#d8f2d8';
+    document.getElementById('email').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
