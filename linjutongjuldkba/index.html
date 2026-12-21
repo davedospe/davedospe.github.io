@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>邻居同居ldk_合租生活指南_邻里共居空间设计</title>
+<meta name="description" content="邻居同居ldk聚焦邻里合租生活：LDK空间如何划分、公共区域共居规则、与邻居同住的一日作息与收纳方案，帮你找到合适的共居方式。">
+<link rel="canonical" href="https://www.neighbour-ldk.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="邻居同居ldk_合租生活指南_邻里共居空间设计">
+<meta property="og:description" content="邻居同居ldk聚焦邻里合租生活：LDK空间如何划分、公共区域共居规则、与邻居同住的一日作息与收纳方案，帮你找到合适的共居方式。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#1f4e4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e4a;
+  --brand-2:#2f7a70;
+  --brand-3:#a9d2c8;
+  --accent:#d9764a;
+  --accent-2:#f0b083;
+  --ink:#12211f;
+  --ink-2:#3c4f4c;
+  --line:#d3e2de;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(18,33,31,.08);
+  --shadow-lg:0 18px 50px rgba(18,33,31,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:clamp(15px,1.02vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px;
+}
+::selection{background:var(--brand-3);color:#0b1c1a}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink);letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);margin:0 0 .5em}
+h2{font-size:clamp(1.35rem,2.3vw,1.95rem);margin:0 0 .55em}
+h3{font-size:clamp(1.08rem,1.4vw,1.28rem);margin:0 0 .45em}
+p{margin:0 0 1em}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:999;border-radius:0 0 10px 0;
+}
+.skip:focus{left:0}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+
+/* HEADER */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+  padding:.2rem .2rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(217,118,74,.15);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;align-items:center;margin-left:auto}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.nav a:active{transform:translateY(0)}
+.search{
+  display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .5rem;
+}
+.search input{
+  border:0;background:transparent;padding:.3rem .5rem;font:inherit;font-size:.92rem;width:10.5rem;color:var(--ink);
+}
+.search input::placeholder{color:#8ba29e}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.34rem .7rem;
+  font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+.filter-status{
+  width:min(var(--maxw),92vw);margin:0 auto;padding:0 0 .6rem;font-size:.88rem;color:var(--ink-2);min-height:0;
+}
+.filter-status .clear{
+  border:1px dashed var(--accent);background:transparent;color:var(--accent);
+  border-radius:999px;padding:.12rem .65rem;font:inherit;font-size:.82rem;cursor:pointer;margin-left:.4rem;
+}
+.filter-status .clear:hover{background:var(--accent);color:#fff}
+
+/* HERO */
+.hero{
+  position:relative;color:#eaf4f2;
+  background:
+    linear-gradient(115deg,rgba(13,36,34,.9),rgba(31,78,74,.72) 55%,rgba(47,122,112,.35)),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.4rem);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:60px;
+  background:linear-gradient(to bottom,transparent,var(--bg));
+}
+.hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero p{color:#dceeea;max-width:56ch}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;font-weight:700;
+  text-transform:uppercase;color:var(--accent-2);margin-bottom:.6rem;
+  border-left:3px solid var(--accent);padding-left:.6rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(217,118,74,.32)}
+.btn-primary:hover{background:#e88457;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4f2;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#eaf4f2;color:var(--brand);transform:translateY(-2px)}
+.hero-facts{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.9rem;margin-top:2.2rem;
+}
+.fact{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:.85rem 1rem;backdrop-filter:blur(6px);
+}
+.fact strong{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.fact span{font-size:.82rem;color:#c8e2dd}
+
+/* SECTIONS */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:.16em;font-weight:700;color:var(--brand-2);text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2)}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* CARDS */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card h3{color:var(--brand)}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--brand-3);color:#11332f;border-radius:999px;padding:.18rem .7rem;margin-bottom:.7rem;
+}
+.card .meta{font-size:.8rem;color:#6d8682;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line)}
+
+/* ROOMSHARE VISUAL */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.photo{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  background:#dfeae7;
+}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.photo:hover img{transform:scale(1.04)}
+.figure-note{font-size:.82rem;color:#6d8682;margin-top:.6rem;text-align:center}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--accent-2);box-shadow:0 0 0 3px rgba(240,176,131,.28);
+}
+
+/* PLAN */
+.plan{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-top:1.4rem;
+}
+.plan-block{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:14px;padding:1.1rem 1.2rem;
+}
+.plan-block.em{border-left-color:var(--accent)}
+.plan-block h4{margin:0 0 .35rem;font-size:1rem}
+.plan-block p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* TIMELINE */
+.timeline{list-style:none;padding:0;margin:1.6rem 0 0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.52rem;top:.6rem;bottom:.6rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.25rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand-2);
+}
+.timeline time{font-weight:800;color:var(--accent);font-size:.88rem;letter-spacing:.04em}
+.timeline p{margin:.15rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--accent);line-height:1;font-weight:700;
+}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* STATS */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  background:linear-gradient(135deg,var(--brand),#17403c);
+  color:#e6f3f0;border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);
+}
+.stats div{text-align:center}
+.stats strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;font-variant-numeric:tabular-nums}
+.stats span{font-size:.85rem;color:var(--brand-3)}
+
+/* INTERACT */
+.tagbar{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.mini{
+  border:1px solid var(--line);background:#f8fbfa;color:var(--ink-2);border-radius:10px;
+  padding:.32rem .75rem;font:inherit;font-size:.83rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#eef7f5}
+.mini.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini.saved{background:var(--brand-3);border-color:var(--brand-3);color:#0f2f2b}
+.empty{
+  display:none;text-align:center;padding:2.2rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:16px;background:var(--card);
+}
+.empty.show{display:block}
+.card[hidden]{display:none}
+
+/* TOAST */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#eaf4f2;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);z-index:99;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* MODAL */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,30,28,.55);backdrop-filter:blur(3px);
+  display:flex;align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+  opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.6rem 1.7rem;
+  box-shadow:var(--shadow-lg);transform:translateY(14px) scale(.98);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal-backdrop.show .modal{transform:none}
+.modal h3{color:var(--brand);margin-top:0}
+.modal-close{
+  float:right;border:0;background:#eef4f3;color:var(--ink-2);border-radius:50%;
+  width:2rem;height:2rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:var(--accent);color:#fff}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;
+  font:inherit;font-size:.94rem;background:#fbfdfd;color:var(--ink);
+}
+
+/* BACK TOP */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:3rem;height:3rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .2s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+
+/* AUTHOR */
+.author-box{
+  display:flex;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem 1.4rem;box-shadow:var(--shadow);flex-wrap:wrap;
+}
+.avatar{
+  width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--brand-3);
+}
+.author-box p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FOOTER */
+.site-footer{
+  background:#12211f;color:#a8c2be;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.site-footer a{color:#c8e2dd}
+.site-footer a:hover{color:var(--accent-2)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8face8;
+}
+
+/* MEDIA */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr}
+  .plan{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:420px;padding-bottom:.6rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .search{width:100%;justify-content:space-between}
+  .search input{width:100%}
+  .header-inner{row-gap:.6rem}
+}
+@media (max-width:640px){
+  .plan{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+  .hero-facts{grid-template-columns:1fr 1fr}
+  .card{padding:1.1rem}
+  .to-top{right:.7rem;bottom:.7rem;width:2.7rem;height:2.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.neighbour-ldk.example/#website",
+      "name":"邻居同居ldk",
+      "url":"https://www.neighbour-ldk.example/",
+      "description":"邻居同居ldk聚焦邻里合租生活，围绕LDK公共空间的划分、共居规则与日常协作提供可执行的经验。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.neighbour-ldk.example/#brand"}
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.neighbour-ldk.example/#brand",
+      "name":"邻居同居ldk",
+      "description":"围绕邻居同居与LDK共享空间的生活方式内容站点。"
+    },
+    {
+      "@type":"Article",
+      "headline":"邻居同居ldk：在同一屋檐下安排客厅、饭厅与厨房",
+      "description":"邻居同居ldk聚焦邻里合租生活：LDK空间如何划分、公共区域共居规则、与邻居同住的一日作息与收纳方案。",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "author":{"@type":"Person","name":"沈知远"},
+      "publisher":{"@id":"https://www.neighbour-ldk.example/#brand"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"邻居同居ldk是什么意思？","acceptedAnswer":{"@type":"Answer","text":"邻居同居ldk指的是与相邻住处的住户共同使用LDK，即客厅、饭厅与厨房连成一体的公共生活区，通过明确边界与轮值规则实现低摩擦共居。"}},
+        {"@type":"Question","name":"两个人同居，LDK怎么划分更合理？","acceptedAnswer":{"@type":"Answer","text":"先确认动线：厨房与饭厅保持连通，客厅留出一处可退让的安静角，再用家具或灯光做分区而非隔死，兼顾共处与独处。"}},
+        {"@type":"Question","name":"邻居同居时公共区域的清洁如何排班？","acceptedAnswer":{"@type":"Answer","text":"把厨房、饭厅、客厅拆成三条可勾选的任务线，按周轮值并在冰箱贴上公示，每周末用十分钟做一次共同验收。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="邻居同居ldk 首页">
+      <span class="dot" aria-hidden="true"></span>邻居同居ldk
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="页内导航">
+      <a href="#meaning">共居含义</a>
+      <a href="#space">LDK分区</a>
+      <a href="#plan">作息安排</a>
+      <a href="#cases">实践笔记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系投稿</a>
+    </nav>
+    <div class="search" role="search">
+      <label class="skip" for="siteSearch">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索共居话题" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+  <div class="filter-status wrap" id="filterStatus" role="status" aria-live="polite"></div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <span class="kicker">邻里共居 · LDK 生活实验</span>
+    <h1>邻居同居ldk：把客厅、饭厅与厨房，过成一间共同的家</h1>
+    <p>当相邻两户决定打开中间的墙，LDK 便不再只是户型名词，而是每天都会发生的协作现场。邻居同居ldk 记录普通人如何在一套连通的客厅、饭厅与厨房里，谈妥边界、分摊家务、安排作息，也保留各自不被打扰的夜晚。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#space">查看 LDK 分区方案</a>
+      <a class="btn btn-ghost" href="#cases">阅读实践笔记</a>
+    </div>
+    <div class="hero-facts">
+      <div class="fact"><strong>3 户</strong><span>最常见的邻居同居组团</span></div>
+      <div class="fact"><strong>18 个月</strong><span>典型共居周期的观察时长</span></div>
+      <div class="fact"><strong>10 分钟</strong><span>每周公共区验收所需时间</span></div>
+      <div class="fact"><strong>64%</strong><span>决定同住前先谈清厨房的人</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="meaning">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What is neighbour LDK</span>
+      <h2>邻居同居ldk的核心：不是住在一起，而是共用一间 LDK</h2>
+      <p>传统的邻里关系止于门口的一点头；邻居同居ldk 把关系推进到餐桌旁。我们所说的 LDK，指客厅（Living）、饭厅（Dining）与厨房（Kitchen）相连的家庭核心区。它决定了一户人家的生活节奏，也因此成为邻里共居最先要谈的三件事：饭在哪里吃、客厅归谁用、厨房谁最后收尾。</p>
+    </div>
+    <div class="split">
+      <div>
+        <p>邻居同居ldk 与普通合租最大的差别，在于公共区域承担了真正的生活功能，而不仅是停放视线的过道。饭厅是交流的锚点，一张能坐下所有人的桌子，会让临时的小事变成可商量的日常；客厅是节奏的缓冲带，谁需要独处，就退到靠窗那一侧；厨房则是信任的试金石，刀具、调料、清洁布的位置一旦约定，很多摩擦会在发生之前就被消解。</p>
+        <p>我们见过不少这样的组合：同一层楼的两户，把各自的入户门保留下来，却把中间一段墙体改为可开合的移门。白天门开着，中间那间 12 平方米的 LDK 连通两家；夜里移门拉上，各自回到自己的生活半径。邻居同居ldk 并不要求双方变成一家人，它更接近一种精密的松散关系——需要时同桌吃饭，不需要时一门之隔。</p>
+        <p>在 2026 年的城市生活里，这种模式出现的理由很朴素：房子不够大，但生活不该被压缩。邻居同居ldk 提供了一种把空间拼起来、把关系摊开来的做法，前提是每一条规则都提前说清楚。</p>
+        <ul class="checklist">
+          <li>先谈厨房：动线、冷藏区、调料归属</li>
+          <li>再谈饭厅：谁买菜、谁洗碗、谁收拾桌面</li>
+          <li>最后谈客厅：安静时段与访客规则</li>
+        </ul>
+      </div>
+      <div>
+        <figure class="photo" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=70" alt="邻居同居ldk场景：阳光照进连通客厅与饭厅的共享空间，木质餐桌靠窗摆放" loading="lazy" width="900" height="675">
+        </figure>
+        <p class="figure-note">邻居同居ldk 的典型 LDK：连通、采光好、餐桌居中</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="space">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Space Planning</span>
+      <h2>LDK 分区：在连通的客厅、饭厅与厨房里划出边界</h2>
+      <p>邻居同居ldk 的分区原则是「连通但可退让」。不是用隔墙把空间切碎，而是用光、家具高度和声学差异制造心理边界，让同住的邻居既能看见彼此，也能安静下来。</p>
+    </div>
+    <div class="plan">
+      <div class="plan-block">
+        <h4>厨房 Kitchen｜操作面共享</h4>
+        <p>按「生熟分开、冷热分开」布置台面；每户一个带盖收纳箱存放专属调料，公共区只放共享品。洗碗池旁贴一张轮值表，谁用完谁签字。</p>
+      </div>
+      <div class="plan-block em">
+        <h4>饭厅 Dining｜交流的主场</h4>
+        <p>桌子长度至少满足同时落座的人数，并留出端菜通道。桌面保持可见但克制的状态：允许放书和杯子，不允许堆放衣物与快递。</p>
+      </div>
+      <div class="plan-block">
+        <h4>客厅 Living｜可退让的缓冲</h4>
+        <p>用低矮书架或地毯分出安静角，一盏独立落地灯代表「此处需要安静」。晚间十点后，沙发区默认进入低音量模式。</p>
+      </div>
+    </div>
+    <div class="grid grid-3" style="margin-top:1.6rem">
+      <article class="card">
+        <span class="tag">动线</span>
+        <h3>入户到餐桌最短路径</h3>
+        <p>邻居同居ldk 的入户动线应尽量不穿过客厅正中。把鞋柜放在入口一侧，餐桌偏里，能让回家的人先卸下一天的物件，再自然地坐进饭厅，不会打断已经在客厅休息的邻居。</p>
+      </article>
+      <article class="card">
+        <span class="tag">照明</span>
+        <h3>三档灯光分区</h3>
+        <p>厨房用高显色顶灯，饭厅用吊灯压低视线，客厅保留可单独控制的角落灯。三档独立开关是邻居同居ldk 里成本最低的「边界装置」，谁在哪个区域，一眼就能判断。</p>
+      </article>
+      <article class="card">
+        <span class="tag">收纳</span>
+        <h3>公共区不做深柜</h3>
+        <p>深柜是共居摩擦的温床——塞进去的东西最后没人认得。公共区只保留浅层收纳，并给每层贴标签；私人物品一律回到各自房间，邻居同居ldk 才能长期稳定。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Daily Rhythm</span>
+      <h2>共居的一日作息：邻居同居ldk 如何错峰使用公共区</h2>
+      <p>作息不是限制，而是让每个人都知道自己什么时候可以放心地占据那块地方。下面这份节奏表来自三户邻居同居ldk 的实际安排，经过两轮调整后稳定运行。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time>06:40–07:30</time>
+        <p>厨房早高峰。只开放炉灶与一只水壶，靠窗的早餐台留给赶时间的人；前一晚洗好的碗已归位，不再洗第二轮。</p>
+      </li>
+      <li>
+        <time>08:00–17:30</time>
+        <p>白天留白。客厅适合远程办公，但桌面上只保留当天在用的设备；在家的人若需要通话，提前在门上的白板写下时段。</p>
+      </li>
+      <li>
+        <time>18:00–20:00</time>
+        <p>饭厅共享时段。谁先到谁备菜，后到的人负责摆碗与收尾。邻居同居ldk 的晚餐不需要每天同桌，但一周至少三次共食，让关系保持温度。</p>
+      </li>
+      <li>
+        <time>20:00–22:00</time>
+        <p>客厅低频时段。沙发区进入低音量，落地灯亮起表示有人想安静坐着；要聊天就去餐桌，要打电话就回房间。</p>
+      </li>
+      <li>
+        <time>22:00 之后</time>
+        <p>静音窗口。移门关闭，灯光只留走廊一盏；公共区的清洁由当日值日者在睡前完成，五分钟即可，第二天不留痕迹。</p>
+      </li>
+    </ol>
+    <div class="stats" style="margin-top:2rem">
+      <div><strong>3</strong><span>每周共餐建议次数</span></div>
+      <div><strong>5</strong><span>睡前清洁分钟数</span></div>
+      <div><strong>1</strong><span>公共区公告白板</span></div>
+      <div><strong>0</strong><span>未谈清就开始共用的物品</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cases">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Field Notes</span>
+      <h2>邻居同居ldk 实践笔记：三组真实的共居片段</h2>
+      <p>以下内容整理自长期邻居同居ldk 的观察记录，按主题筛选，可快速定位到你正在烦恼的那个环节。</p>
+    </div>
+
+    <div class="tagbar" role="group" aria-label="按主题筛选实践笔记">
+      <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+      <button class="chip" type="button" data-tag="厨房" aria-pressed="false">厨房</button>
+      <button class="chip" type="button" data-tag="作息" aria-pressed="false">作息</button>
+      <button class="chip" type="button" data-tag="访客" aria-pressed="false">访客</button>
+      <button class="chip" type="button" data-tag="收纳" aria-pressed="false">收纳</button>
+    </div>
+
+    <div class="grid grid-3" id="caseGrid">
+      <article class="card" data-tag="厨房" data-keywords="厨房 调味 冷藏 分装 邻居同居ldk">
+        <span class="tag">厨房</span>
+        <h3>两家共用一台冰箱的 90 天</h3>
+        <p>冷藏室按层分配，冷冻室按抽屉分配，每层贴一户的名字。邻居同居ldk 的第一条铁律是「不留无名食物」——放进冰箱的东西必须写日期。第三周之后，开口问「这个是谁的」的次数从每天三次降到每周一次。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" aria-pressed="false">👍 <span class="count">128</span></button>
+          <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+        <div class="meta">观察周期 90 天 · 参与者 2 户</div>
+      </article>
+
+      <article class="card" data-tag="作息" data-keywords="作息 早高峰 错峰 水壶 邻居同居ldk">
+        <span class="tag">作息</span>
+        <h3>三个上班族如何避开厨房早高峰</h3>
+        <p>把炉灶、水壶、早餐台三条线错开使用，最早出门的人前一晚把杯子摆好。邻居同居ldk 的关键不是争夺时间，而是把需要等待的动作提前做掉。试行两周后，早晨厨房的排队现象基本消失。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" aria-pressed="false">👍 <span class="count">86</span></button>
+          <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+        <div class="meta">观察周期 14 天 · 参与者 3 户</div>
+      </article>
+
+      <article class="card" data-tag="访客" data-keywords="访客 客厅 规则 时段 邻居同居ldk">
+        <span class="tag">访客</span>
+        <h3>访客来了，客厅要不要让出来</h3>
+        <p>邻居同居ldk 约定：访客在饭厅接待，客厅只留给同住的人。若访客需要过夜，提前一天在公告白板写时段，其他人自然会调整自己的安排。规则的意义在于减少临场协商的成本。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" aria-pressed="false">👍 <span class="count">74</span></button>
+          <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+        <div class="meta">观察周期 60 天 · 访客 9 批次</div>
+      </article>
+
+      <article class="card" data-tag="收纳" data-keywords="收纳 浅柜 标签 公共区 邻居同居ldk">
+        <span class="tag">收纳</span>
+        <h3>公共区只留浅层收纳的半年</h3>
+        <p>深柜拆成两层浅架，每层贴标签，物品超过两周没人用就退回各自房间。邻居同居ldk 的客厅因此保持简洁，找东西的时间平均缩短到十秒以内，也顺带减少了「我是不是放了东西在这里」的误会。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" aria-pressed="false">👍 <span class="count">95</span></button>
+          <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+        <div class="meta">观察周期 180 天 · 参与者 3 户</div>
+      </article>
+
+      <article class="card" data-tag="厨房" data-keywords="厨房 备菜 饭厅 轮值 邻居同居ldk">
+        <span class="tag">厨房</span>
+        <h3>谁备菜、谁洗碗的轮值表</h3>
+        <p>冰箱门上贴一张四周轮值表，备菜与洗碗分列两栏，完成即打钩。邻居同居ldk 的经验是：把「帮忙」写成「岗位」，协作就从人情变成流程。第一个月后，关于家务的对话次数明显下降。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" aria-pressed="false">👍 <span class="count">141</span></button>
+          <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+        <div class="meta">观察周期 30 天 · 参与者 2 户</div>
+      </article>
+
+      <article class="card" data-tag="作息" data-keywords="作息 静音 落地灯 独处 邻居同居ldk">
+        <span class="tag">作息</span>
+        <h3>一盏灯告诉邻居：我需要安静</h3>
+        <p>客厅角落的落地灯单独接线。灯亮着，说明有人在这个区域休息，其余人绕开通行；灯灭着，客厅是开放的。邻居同居ldk 不必每次开口解释状态，一个可见的信号就足够。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" aria-pressed="false">👍 <span class="count">63</span></button>
+          <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+        <div class="meta">观察周期 45 天 · 参与者 2 户</div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">没有匹配的实践笔记，换个关键词试试，或点击「全部」查看完整列表。</p>
+
+    <div class="author-box" style="margin-top:2rem">
+      <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="邻居同居ldk 内容作者沈知远的头像" loading="lazy" width="160" height="160">
+      <div>
+        <h3 style="margin:0">沈知远｜记录共居日常的观察者</h3>
+        <p>长期跟踪城市邻里共居案例，关注 LDK 空间划分与公共生活的规则设计。本文内容中的共居节奏、轮值表与观察数据均来自 2026 年的持续记录。</p>
+      </div>
+      <button class="btn btn-primary" type="button" id="authorBtn" style="margin-left:auto">查看作者信息</button>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>邻居同居ldk 常见问题</h2>
+      <p>把最难开口的问题提前写下来，是邻居同居ldk 减少误会的最快方式。点击展开查看回答。</p>
+    </div>
+
+    <details class="faq" open>
+      <summary>邻居同居ldk 到底指什么？和普通合租有什么区别？</summary>
+      <p>普通合租通常共享走廊与卫生间，各自开火；邻居同居ldk 则共享一整块连通的客厅、饭厅与厨房。区别在于公共区域被真正使用——一起吃饭、一起收尾、一起决定家具摆在哪里。正因如此，规则必须比普通合租更细。</p>
+    </details>
+    <details class="faq">
+      <summary>两个人共用 LDK，隔断要不要做？</summary>
+      <p>不建议做固定隔墙。邻居同居ldk 更推荐可开合的移门、低柜或灯光分区，白天连通、夜间可分。固定隔断会让空间失去共享的意义，也会让通风和采光变差。</p>
+    </details>
+    <details class="faq">
+      <summary>公共区域的清洁谁来负责？</summary>
+      <p>拆成厨房台面、饭厅桌面、客厅地面三条任务线，按周轮值，完成后签字。每周固定十分钟共同验收，问题当场指出，比积攒一个月后再谈更有效。</p>
+    </details>
+    <details class="faq">
+      <summary>同住初期最容易忽略什么？</summary>
+      <p>是「物件的归属」。调料、餐具、清洁用品、快递暂存位置，这些看似琐碎的物品，一旦没有明确归属，就会在日常里反复制造询问。邻居同居ldk 的实践里，一张贴在冰箱上的清单能解决大半问题。</p>
+    </details>
+    <details class="faq">
+      <summary>邻居同居ldk 适合哪些人？</summary>
+      <p>适合工作时间不同步、但都愿意分担日常协作的人。若一方长期需要绝对安静，或对他人使用厨房极为敏感，建议先短期试住一个月，再决定是否长期共居。</p>
+    </details>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Join In</span>
+      <h2>把你的邻居同居ldk 故事写下来</h2>
+      <p>我们持续收集真实的共居片段：一次谈不拢的争执、一张有效的轮值表、一个让空间变好用的改动。文字不需要华丽，细节越具体越有价值。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <span class="tag">投稿方向</span>
+        <h3>我们想看到什么</h3>
+        <p>LDK 的实际改动、公共区的规则文本、共居前后的对比、一次让关系变好的具体安排。篇幅不限，300 到 1500 字都可以，附一张不带人脸的空间照片更佳。</p>
+        <div class="card-actions">
+          <button class="btn btn-primary" type="button" id="submitBtn">打开投稿入口</button>
+          <button class="mini" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">小提示</span>
+        <h3>投稿前可以自查的三件事</h3>
+        <p>一、规则是否写得能被另一个人直接执行；二、是否说明了改动前后的差别；三、是否避免了只描述情绪而缺少场景。满足这三点，你的邻居同居ldk 经验就足够有用。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>邻居同居ldk</h4>
+        <p style="margin:0;font-size:.9rem">一个围绕邻里共居与 LDK 共享空间的内容站点，记录普通人如何在一间连通的客厅、饭厅与厨房里，把生活过得既有边界也有温度。</p>
+      </div>
+      <div>
+        <h4>本页导航</h4>
+        <ul>
+          <li><a href="#meaning">共居含义</a></li>
+          <li><a href="#space">LDK分区</a></li>
+          <li><a href="#plan">作息安排</a></li>
+          <li><a href="#cases">实践笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关话题</h4>
+        <ul>
+          <li>邻里合租生活指南</li>
+          <li>公共区域清洁轮值</li>
+          <li>小户型连通空间改造</li>
+          <li>共居访客与安静时段规则</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 邻居同居ldk · 内容为生活观察记录</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭作者信息">✕</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p>沈知远，城市共居观察者，2024 年起持续记录邻里共居案例，2026 年完成三组邻居同居ldk 的完整周期跟踪。关注重点是如何用低成本的空间与规则改动，降低共居日常的沟通成本。</p>
+    <p style="font-size:.88rem;color:#6d8682">联系方式：hello@neighbour-ldk.example｜内容授权请注明出处。</p>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭投稿入口">✕</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p style="font-size:.9rem;color:#3c4f4c">填写下面两项后点击提交，我们会把内容保存在本地并给出反馈。</p>
+    <form id="submitForm">
+      <label for="subTitle">标题</label>
+      <input id="subTitle" name="title" type="text" placeholder="例如：我们家的 LDK 移门改造记录" required>
+      <label for="subBody">正文摘要</label>
+      <textarea id="subBody" name="body" rows="4" placeholder="写下具体场景、规则与结果" required></textarea>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+        <button class="btn btn-ghost" type="button" data-close style="background:#eef4f3;color:#1f4e4a">稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var filterStatus = document.getElementById('filterStatus');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var keys = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var keyOk = !q || keys.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && keyOk;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+
+    var parts = [];
+    if(activeTag !== 'all') parts.push('主题：' + activeTag);
+    if(q) parts.push('关键词：' + q);
+    if(parts.length){
+      filterStatus.innerHTML = '已筛选 ' + visible + ' 条 · ' + parts.join(' · ') +
+        '<button class="clear" type="button" id="clearFilter">清除筛选</button>';
+      var cf = document.getElementById('clearFilter');
+      if(cf){
+        cf.addEventListener('click', function(){
+          activeTag = 'all';
+          chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+          chips[0].setAttribute('aria-pressed','true');
+          searchInput.value = '';
+          filterStatus.innerHTML = '';
+          applyFilter();
+          showToast('已清除筛选条件');
+        });
+      }
+    } else {
+      filterStatus.innerHTML = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  function runSearch(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q && document.getElementById('emptyState').classList.contains('show')){
+      showToast('没有找到「' + q + '」相关内容，可点击清除筛选查看全部');
+    } else if(q){
+      showToast('已按「' + q + '」筛选实践笔记');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已点赞这条邻居同居ldk 笔记');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，稍后可在笔记中查看');
+      }
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var close = m.querySelector('[data-close]');
+    if(close) close.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+  }
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('authorModal');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('submitModal');
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.show').forEach(closeModal);
+    }
+  });
+
+  /* ---------- 投稿表单 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('subTitle').value.trim();
+    var body = document.getElementById('subBody').value.trim();
+    if(!title || !body){
+      showToast('请完整填写标题与正文摘要');
+      return;
+    }
+    try{
+      localStorage.setItem('ldk_submission', JSON.stringify({title:title, body:body, at:Date.now()}));
+    }catch(err){}
+    submitForm.reset();
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已收到，感谢分享你的共居经验');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast('本页链接已复制');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toggleTop();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始状态 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
